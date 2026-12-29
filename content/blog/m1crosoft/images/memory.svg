@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 552 302" role="img" aria-labelledby="memory-title memory-desc">
+  <title id="memory-title">How a packet updates memory</title>
+  <desc id="memory-desc">The address bytes 96 and 42 and data bytes be and 8a feed the memory update. At indices 22 and 2, T receives be and b3, and S receives 48 and 39.</desc>
+  <g stroke="#60a5fa" stroke-width="1.5" fill="#1f1f22">
+    <path d="M10 10H542V84H10Z M78 10V48 M294 10V48"/>
+    <path fill="#27272a" d="M10 48H542V84H10Z"/>
+    <path d="M146 10V84 M226 10V84 M362 10V84 M470 10V84"/>
+    <path fill="none" d="M78 84V105H294V84 M186 105V123 M186 166V184 M99 201V184H273V201"/>
+    <rect x="99" y="126" width="174" height="40" fill="#27272a"/>
+    <rect x="19" y="205" width="160" height="88"/>
+    <rect x="193" y="205" width="160" height="88"/>
+    <path fill="#27272a" d="M19 205H179V237H19Z M193 205H353V237H193Z"/>
+  </g>
+  <path fill="#60a5fa" d="M181 117h10l-5 9Z M94 196h10l-5 9Z M268 196h10l-5 9Z"/>
+  <g font-family="'JetBrains Mono',monospace" text-anchor="middle" fill="#fff" font-size="15">
+    <g font-size="18">
+      <text x="44" y="35">96</text>
+      <text x="112" y="35">42</text>
+      <text x="186" y="35">00</text>
+      <text x="260" y="35">be</text>
+      <text x="328" y="35">8a</text>
+      <text x="416" y="35">00</text>
+      <text x="506" y="35">7a</text>
+    </g>
+    <text x="78" y="71">Addresses</text>
+    <text x="186" y="71">Check</text>
+    <text x="294" y="71">Data</text>
+    <text x="416" y="71">Counter</text>
+    <text x="506" y="71">CRC</text>
+    <text x="186" y="152" font-size="17">Memory update</text>
+    <text x="99" y="226">Secondary (T)</text>
+    <text x="273" y="226">SESSION (S)</text>
+    <g text-anchor="start" xml:space="preserve" font-size="16">
+      <text x="56" y="259">[22] = <tspan fill="#93c5fd">be</tspan></text>
+      <text x="56" y="281">[2]  = <tspan fill="#93c5fd">b3</tspan></text>
+      <text x="230" y="259">[22] = <tspan fill="#93c5fd">48</tspan></text>
+      <text x="230" y="281">[2]  = <tspan fill="#93c5fd">39</tspan></text>
+    </g>
+  </g>
+</svg>

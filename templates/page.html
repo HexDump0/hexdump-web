@@ -3,7 +3,7 @@
 {% block content %}
 <div class="absolute top-0 left-0 right-0 h-96 z-0 overflow-hidden pointer-events-none">
   {% for asset in page.assets %}
-  {% if asset is containing("banner.jpg") %}
+  {% if asset is containing(pat="banner.jpg") %}
     <img src="{{ asset | replace(from=' ', to='-')}}" class="w-full h-full object-cover opacity-60" alt="">
   {% endif %}
   {% endfor %}

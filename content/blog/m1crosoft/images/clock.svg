@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 262" role="img" aria-labelledby="m1time" style="display:block;max-width:800px">
+<title id="m1time">One block. B721 copies B29 during phases 0 to 77. Both hold for five ticks. B29 samples B3321 during phases 83 to 161.</title>
+<style>
+@keyframes m1sweep{from{transform:translateX(0)}to{transform:translateX(486px)}}
+@media(prefers-reduced-motion:no-preference){#m1tick{animation:m1sweep 5s linear infinite}}
+</style>
+<g font-family="'JetBrains Mono',monospace" font-size="21" fill="#fff">
+<path d="M130 70H616V205H130Z" fill="#27272a"/>
+<path d="M130 70H364V133H130Z" fill="#93c5fd" fill-opacity=".15" stroke="#93c5fd"/>
+<path d="M379 142H616V205H379Z" fill="#22d3ee" fill-opacity=".14" stroke="#22d3ee"/>
+<path d="M364 60V216M379 60V216" stroke="#a1a1aa" stroke-dasharray="4 4"/>
+<text x="12" y="41" fill="#a1a1aa">Phase</text>
+<text x="12" y="109">B721</text><text x="12" y="181">B29</text>
+<g text-anchor="middle">
+<text x="130" y="41">0</text><text x="352" y="41">77</text><text x="392" y="41">83</text><text x="611" y="41">161</text>
+<text x="247" y="109" fill="#93c5fd">Copy B29</text><text x="498" y="109" fill="#a1a1aa">Hold</text>
+<text x="247" y="181" fill="#a1a1aa">Hold</text><text x="498" y="181" fill="#22d3ee">Copy B3321</text>
+<text x="372" y="249" fill="#a1a1aa" font-size="19">78–82 · both hold</text>
+</g>
+<path id="m1tick" d="M130 61V214" stroke="#fff" stroke-width="2" opacity=".72"/>
+</g></svg>

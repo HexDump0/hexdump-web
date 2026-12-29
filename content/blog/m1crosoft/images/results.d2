@@ -1,0 +1,44 @@
+vars: {d2-config: {layout-engine: tala}}
+direction: down
+grid-rows: 4
+grid-columns: 3
+grid-gap: 0
+style.fill: transparent
+
+classes: {
+  heading: {
+    height: 52
+    style: {
+      fill: "#27272a"
+      font-color: "#ffffff"
+      stroke: "#60a5fa"
+      font-size: 18
+      bold: true
+    }
+  }
+  cell: {
+    height: 48
+    style: {
+      fill: "#1f1f22"
+      font-color: "#ffffff"
+      stroke: "#60a5fa"
+      font-size: 19
+    }
+  }
+}
+
+route: Route {class: heading; width: 126}
+frames: Frames acknowledged {class: heading; width: 260}
+bytes: SESSION bytes {class: heading; width: 188}
+a: AAAA… {class: cell; width: 126; style.font-color: "#93c5fd"}
+ack_a: 64 {class: cell; width: 260}
+out_a: 0 {class: cell; width: 188; style.font-color: "#e06c75"; style.bold: true}
+b: BBBB… {class: cell; width: 126; style.font-color: "#93c5fd"}
+ack_b: 64 {class: cell; width: 260}
+out_b: 0 {class: cell; width: 188; style.font-color: "#e06c75"; style.bold: true}
+
+# Random(2026).choices("AB", k=64)
+# ABBBAABBBBBBBBABABABBBAABBBBBAABAABBBABAAABAABBBABAABABAAAABBABA
+mixed: ABBBAA… {class: cell; width: 126; style.font-color: "#93c5fd"}
+ack_mixed: 64 {class: cell; width: 260}
+out_mixed: 0 {class: cell; width: 188; style.font-color: "#e06c75"; style.bold: true}

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 290" width="580" style="display:block;width:100%;max-width:580px;height:auto;margin:1.5rem auto" role="img" aria-labelledby="m1route-title m1route-desc">
+  <title id="m1route-title">ROUTE = ABBA…B</title>
+  <desc id="m1route-desc">Each column is one frame. The letter above it selects which lane feeds the receiver. Blue marks lane A in frames 1 and 4, and lane B in frames 2, 3 and 64.</desc>
+  <defs>
+    <g id="m1-packet" stroke="currentColor">
+      <rect x="-32" y="-16" width="64" height="32" fill="#232326" stroke-width="1.5"/>
+      <path d="M-21 -8v16m7 -16v16m7 -16v16m7 -16v16m7 -16v16m7 -16v16m7 -16v16" stroke-width="4"/>
+    </g>
+  </defs>
+  <g font-family="'JetBrains Mono',monospace" font-size="16" fill="#fff">
+    <text x="8" y="34">ROUTE</text>
+    <path d="M8 54H572" stroke="#3f3f46"/>
+    <text x="8" y="81" fill="#a1a1aa">Frame</text>
+    <text x="8" y="123">Lane A</text>
+    <text x="8" y="183">Lane B</text>
+    <g text-anchor="middle">
+      <rect x="84" y="235" width="488" height="46" fill="#27272a" stroke="#60a5fa" stroke-width="1.5"/>
+      <text x="328" y="264" font-size="18">Receiver circuit</text>
+      <g fill="#a1a1aa" font-size="20">
+        <text x="460" y="33">…</text>
+        <text x="460" y="123">…</text>
+        <text x="460" y="183">…</text>
+      </g>
+      <g transform="translate(124 0)">
+        <rect x="-17" y="10" width="34" height="34" fill="#60a5fa"/>
+        <text y="34" font-size="20" font-weight="600" fill="#18181b">A</text>
+        <text y="81" fill="#a1a1aa">1</text>
+        <use href="#m1-packet" y="117" color="#60a5fa"/>
+        <use href="#m1-packet" y="177" color="#52525b"/>
+        <path d="M0 133v14h46v60H0v21" fill="none" stroke="#60a5fa" stroke-width="1.75"/>
+        <path d="M-5 225h10l-5 9Z" fill="#60a5fa"/>
+      </g>
+      <g transform="translate(216 0)">
+        <rect x="-17" y="10" width="34" height="34" fill="#60a5fa"/>
+        <text y="34" font-size="20" font-weight="600" fill="#18181b">B</text>
+        <text y="81" fill="#a1a1aa">2</text>
+        <use href="#m1-packet" y="117" color="#52525b"/>
+        <use href="#m1-packet" y="177" color="#60a5fa"/>
+        <path d="M0 193v35" fill="none" stroke="#60a5fa" stroke-width="1.75"/>
+        <path d="M-5 225h10l-5 9Z" fill="#60a5fa"/>
+      </g>
+      <g transform="translate(308 0)">
+        <rect x="-17" y="10" width="34" height="34" fill="#60a5fa"/>
+        <text y="34" font-size="20" font-weight="600" fill="#18181b">B</text>
+        <text y="81" fill="#a1a1aa">3</text>
+        <use href="#m1-packet" y="117" color="#52525b"/>
+        <use href="#m1-packet" y="177" color="#60a5fa"/>
+        <path d="M0 193v35" fill="none" stroke="#60a5fa" stroke-width="1.75"/>
+        <path d="M-5 225h10l-5 9Z" fill="#60a5fa"/>
+      </g>
+      <g transform="translate(400 0)">
+        <rect x="-17" y="10" width="34" height="34" fill="#60a5fa"/>
+        <text y="34" font-size="20" font-weight="600" fill="#18181b">A</text>
+        <text y="81" fill="#a1a1aa">4</text>
+        <use href="#m1-packet" y="117" color="#60a5fa"/>
+        <use href="#m1-packet" y="177" color="#52525b"/>
+        <path d="M0 133v14h46v60H0v21" fill="none" stroke="#60a5fa" stroke-width="1.75"/>
+        <path d="M-5 225h10l-5 9Z" fill="#60a5fa"/>
+      </g>
+      <g transform="translate(532 0)">
+        <rect x="-17" y="10" width="34" height="34" fill="#60a5fa"/>
+        <text y="34" font-size="20" font-weight="600" fill="#18181b">B</text>
+        <text y="81" fill="#a1a1aa">64</text>
+        <use href="#m1-packet" y="117" color="#52525b"/>
+        <use href="#m1-packet" y="177" color="#60a5fa"/>
+        <path d="M0 193v35" fill="none" stroke="#60a5fa" stroke-width="1.75"/>
+        <path d="M-5 225h10l-5 9Z" fill="#60a5fa"/>
+      </g>
+    </g>
+  </g>
+</svg>

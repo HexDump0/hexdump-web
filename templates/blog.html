@@ -6,12 +6,13 @@
     {% if paginator.pages %}
     <h2 class="text-4xl jetbrains-mono-regular mb-8">New</h2>
     <div class="flex gap-8 mb-16 flex-col md:flex-row flex-wrap">
-        {% for post in paginator.pages | slice(end=2) %}
+        {% for post in paginator.pages %}
+        {% if loop.index <= 2 %}
         <a href="{{ post.permalink }}"
             class="bg-zinc-800 rounded-xl p-6 w-full md:w-96 h-56 md:h-60 flex flex-col relative group transition-transform duration-300 overflow-hidden cursor-pointer no-underline">
             <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                 {% for asset in post.assets %}
-                {% if asset is containing("/banner.") %}
+                {% if asset is containing(pat="/banner.") %}
                 <img src="{{ asset | replace(from=' ', to='-')}}" class="w-full h-full object-cover" alt="">
                 {% endif %}
                 {% endfor %}
@@ -29,6 +30,7 @@
                 {{ post.date | date(format="%d/%m/%y") }}
             </div>
         </a>
+        {% endif %}
         {% endfor %}
     </div>
 

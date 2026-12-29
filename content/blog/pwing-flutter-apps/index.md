@@ -18,7 +18,7 @@ Flutter is an open-source SDK used to write cross-platform apps in Dart. Flutter
 Instead of using native UI components, Flutter draws every pixel on the screen using its own rendering engine. This also means Flutter uses its own HTTP client
 
 The architecture of a typical Flutter app looks like this:
-{{ inline_svg(path="content/blog/pwing-flutter-apps/images/flutter-architecture.svg") }}
+<img src="images/flutter-architecture.svg" style="width:100%;height:auto" alt="Flutter architecture and the platform-specific embedder">
 
 The Dart code of the app is compiled ahead-of-time as an `AOT snapshot` which is then run by the stripped-down Dart VM called `precompiled runtime` inside the Engine.
 
@@ -46,7 +46,7 @@ This would be the easiest method and the one I would recommend you first go for.
 
 ### Intercepting HTTP traffic
 
-{{ inline_svg(path="content/blog/pwing-flutter-apps/images/http-intercepting.svg") }}
+<img src="images/http-intercepting.svg" style="width:100%;height:auto" alt="HTTP traffic flow through the proxy">
 
 Most Flutter apps use the `http` or `dio` package to make HTTP requests, which means they implement SSL pinning and do not respect system proxy settings.
 
@@ -66,7 +66,8 @@ Once you have bypassed SSL pinning, you should proxy the traffic:
 
 If you are using BurpSuite, you should enable `Support invisible proxying`.
 
-{{ resize_image(path="content/blog/pwing-flutter-apps/images/burp.png", width=700, height=500, op="fit") }}
+{% set burp_image = resize_image(path="content/blog/pwing-flutter-apps/images/burp.png", width=700, height=500, op="fit") %}
+<img src="{{ burp_image.url }}" alt="Burp Suite proxy settings">
 
 ## Static Analysis
 

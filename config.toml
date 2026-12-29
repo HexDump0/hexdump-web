@@ -32,7 +32,7 @@ theme = "dark-plus"
 [extra]
 
 [extra.home]
-text = "Hello I'm HexDump0, a random guy who likes to write, hack stuff (web for now) and rant about stupid stuff."
+text = "Hello I'm HexDump0, a random guy who likes to write, hack, make cool projects and rant about stupid stuff."
 subtext = ' -"My crime is that of curiosity."'
 
 [extra.socials]

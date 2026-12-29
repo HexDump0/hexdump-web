@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 228" role="img" aria-labelledby="frame-title frame-desc">
+  <title id="frame-title">One frame in column J</title>
+  <desc id="frame-desc">A zero separator precedes 56 data symbols. Each has a high bit of one, a middle bit for lane A and a low bit for lane B. Reading across either lane gives 56 bits, or seven bytes.</desc>
+  <g font-family="'JetBrains Mono',monospace" font-size="15" text-anchor="middle" fill="white">
+    <g stroke="#60a5fa" stroke-width="1.4">
+      <rect x="165" y="12" width="400" height="165" fill="#1f1f22"/>
+      <path d="M165 12H565V53H165Z" fill="#27272a"/>
+      <path d="M165 94H565M165 135H565M245 53V177M325 53V177M405 53V177M485 53V177" fill="none"/>
+      <rect x="18" y="12" width="124" height="41" fill="#27272a"/>
+      <path d="M142 32H164"/>
+    </g>
+    <text x="80" y="38">0 (start)</text>
+    <text x="365" y="38">56 data symbols</text>
+    <g text-anchor="end">
+      <text x="143" y="79">Data / B25</text>
+      <text x="143" y="120">Lane A / B26</text>
+      <text x="143" y="161">Lane B / B27</text>
+    </g>
+    <g fill="#a1a1aa">
+      <text x="205" y="79">1</text><text x="285" y="79">1</text><text x="365" y="79">1</text><text x="445" y="79">...</text><text x="525" y="79">1</text>
+    </g>
+    <g fill="#93c5fd">
+      <text x="205" y="120">A1</text><text x="285" y="120">A2</text><text x="365" y="120">A3</text><text x="445" y="120">...</text><text x="525" y="120">A56</text>
+    </g>
+    <text x="205" y="161">B1</text><text x="285" y="161">B2</text><text x="365" y="161">B3</text><text x="445" y="161">...</text><text x="525" y="161">B56</text>
+    <path d="M165 186v6h400v-6" fill="none" stroke="#60a5fa" stroke-width="1.4"/>
+    <text x="365" y="215" fill="#a1a1aa" font-style="italic">56 bits = 7 bytes per lane</text>
+  </g>
+</svg>
