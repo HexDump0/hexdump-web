@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 242" role="img">
+<title>Amber activated after the seal on the corrected timeline</title>
+<g font-family="'JetBrains Mono',monospace" text-anchor="middle">
+  <text x="320" y="26" fill="#a1a1aa" font-size="16">Capture order</text>
+  <rect x="16" y="41" width="160" height="40" fill="#232326" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="96" y="67" fill="white" font-size="16">Cobalt</text>
+  <rect x="240" y="41" width="160" height="40" fill="#232326" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="320" y="67" fill="white" font-size="16">Amber</text>
+  <rect x="464" y="41" width="160" height="40" fill="#232326" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="544" y="67" fill="white" font-size="16">Seal</text>
+  <path d="M176 61h60 M400 61h60" stroke="#60a5fa" fill="none" stroke-width="1.5"/>
+<path fill="#60a5fa" d="M230 56l9 5-9 5Z M454 56l9 5-9 5Z"/>
+  <text x="320" y="124" fill="#a1a1aa" font-size="16">Time relative to the seal</text>
+  <path d="M62 193H578" stroke="#60a5fa" fill="none" stroke-width="1.5"/>
+  <rect x="18" y="146" width="124" height="34" fill="#232326" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="80" y="169" fill="white" font-size="16">Cobalt</text>
+  <path d="M80 180v23" stroke="#60a5fa" fill="none" stroke-width="1.5"/>
+  <text x="80" y="226" fill="#93c5fd" font-size="16">-303 ms</text>
+  <rect x="306" y="146" width="124" height="34" fill="#232326" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="368" y="169" fill="white" font-size="16">Seal</text>
+  <path d="M368 180v23" stroke="#60a5fa" fill="none" stroke-width="1.5"/>
+  <text x="368" y="226" fill="#93c5fd" font-size="16">0 ms</text>
+  <rect x="498" y="146" width="124" height="34" fill="#232326" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="560" y="169" fill="white" font-size="16">Amber</text>
+  <path d="M560 180v23" stroke="#60a5fa" fill="none" stroke-width="1.5"/>
+  <text x="560" y="226" fill="#93c5fd" font-size="16">+202 ms</text>
+</g>
+</svg>

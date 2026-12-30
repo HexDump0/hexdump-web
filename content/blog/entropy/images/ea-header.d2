@@ -1,0 +1,41 @@
+vars: {d2-config: {layout-engine: tala}}
+direction: down
+grid-rows: 2
+grid-columns: 6
+grid-gap: 0
+style.fill: transparent
+
+classes: {
+  bytes: {
+    height: 52
+    style: {
+      fill: "#1f1f22"
+      stroke: "#60a5fa"
+      font-color: "#ffffff"
+      font-size: 21
+    }
+  }
+  field: {
+    height: 44
+    style: {
+      fill: "#27272a"
+      stroke: "#60a5fa"
+      font-color: "#93c5fd"
+      font-size: 17
+    }
+  }
+}
+
+magic: "45 41" {class: bytes; width: 134}
+version: "01" {class: bytes; width: 104}
+kind: "21" {class: bytes; width: 78}
+id: "00 00 10 00" {class: bytes; width: 172}
+index: "00 00 00 00" {class: bytes; width: 172}
+length: "04 93" {class: bytes; width: 108}
+
+m: "Magic (EA)" {class: field; width: 134}
+v: Version {class: field; width: 104}
+k: Type {class: field; width: 78}
+i: Identifier {class: field; width: 172}
+n: Index {class: field; width: 172}
+l: Length {class: field; width: 108}

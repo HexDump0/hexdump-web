@@ -1,0 +1,75 @@
+vars: {d2-config: {layout-engine: tala}}
+direction: down
+grid-rows: 3
+grid-columns: 2
+vertical-gap: 48
+horizontal-gap: 32
+style.fill: transparent
+classes: {
+  group: {
+    grid-gap: 0
+    style: {fill: "#27272a"; stroke: "#60a5fa"; font-color: "#ffffff"; font-size: 21}
+  }
+  cell: {
+    height: 40
+    style: {fill: "#1f1f22"; stroke: "#60a5fa"; font-color: "#ffffff"; font-size: 18}
+  }
+  head: {
+    height: 40
+    style: {fill: "#232326"; stroke: "#60a5fa"; font-color: "#93c5fd"; font-size: 18}
+  }
+}
+parts: 66 fragments in index order {
+  class: group
+  grid-columns: 4
+  first: "0" {class: cell; width: 120}
+  second: "1" {class: cell; width: 120}
+  skip: "..." {class: cell; width: 120}
+  last: "65" {class: cell; width: 120}
+}
+config: Archive settings {
+  class: group
+  grid-columns: 1
+  id: dictionary_object_id {class: cell; width: 254}
+}
+manifest: Manifest / extents {
+  class: group
+  grid-rows: 5
+  grid-columns: 3
+  obj: Object ID {class: head; width: 140}
+  off: Byte offset {class: head; width: 190}
+  len: Length {class: head; width: 150}
+  a: "0" {class: cell}
+  b: "0" {class: cell}
+  c: "8,192" {class: cell}
+  d: "1" {class: cell}
+  e: "8,192" {class: cell}
+  f: "8,192" {class: cell}
+  g: "..." {class: cell}
+  h: "..." {class: cell}
+  i: "..." {class: cell}
+  j: "30,700" {class: cell}
+  k: "251,494,400" {class: cell}
+  l: "7,728" {class: cell}
+}
+dict: Object 65535 {
+  class: group
+  grid-columns: 1
+  count: "00 40 = 64 pairs" {class: head; width: 254}
+  first: "Pair 0 = 00 00" {class: cell}
+  second: "Pair 1 = ff ff" {class: cell}
+  third: "Pair 2 = fe 00" {class: cell}
+  last: "..." {class: cell}
+}
+series: series.bin {
+  class: group
+  grid-columns: 1
+  total: "30,701 objects / 251,502,128 bytes" {class: head; width: 480}
+}
+dictionary: dictionary.bin {
+  class: group
+  grid-columns: 1
+  total: "130 bytes" {class: head; width: 254}
+}
+parts -> manifest -> series: {style.stroke: "#60a5fa"; style.stroke-dash: 3}
+config -> dict -> dictionary: {style.stroke: "#60a5fa"; style.stroke-dash: 3}
