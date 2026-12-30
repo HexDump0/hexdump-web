@@ -1,7 +1,7 @@
 +++
 title = "Entropy"
 date = 2026-12-29
-draft = true
+draft = false
 description = "Rebuilding a dataset from a packet capture for idktheCTF 2026, and how we managed to lose five bytes after recovering 768 MiB."
 [taxonomies]
 tags = ["ctf", "forensics"]

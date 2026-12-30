@@ -1,7 +1,7 @@
 +++
 title = "Last Minute Exam Cram!"
 date = 2026-12-30
-draft = true
+draft = false
 description = "Finding a redacted maths question from the working for the previous one, and figuring out where two cans of C4 were photographed. An OSINT writeup for idktheCTF 2026."
 [taxonomies]
 tags = ["ctf", "osint"]
